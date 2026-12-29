@@ -1,0 +1,80 @@
+.they h1 {
+    text-align: center;
+    font-size: 38px;
+    font-family: 'Arial', sans-serif;
+    font-weight: 700;
+    color: rgb(45, 45, 45);
+    margin-top: 40px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+/* Main Layout */
+.aura {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px 10px;
+    padding: 10px 45px;
+}
+
+/* Card */
+.air {
+    position: relative;
+    border: none !important;
+    overflow: hidden;
+    border-radius: 0;
+    background: transparent !important;
+}
+
+/* Image */
+.mees {
+    width: 100%;
+    height: 410px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Image Hover */
+.air:hover .mees {
+    transform: scale(1.06);
+}
+
+/* Overlay */
+.het {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0 !important;
+    pointer-events: none;
+}
+
+/* Trending Label */
+.sandal {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: red;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    padding: 5px 12px;
+    margin: 0;
+    letter-spacing: 0.3px;
+}
+
+/* Offer Label */
+.thatha {
+    position: absolute;
+    top: 32px;
+    right: 0;
+    background-color: white;
+    color: #222;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 4px 12px;
+    margin: 0;
+}

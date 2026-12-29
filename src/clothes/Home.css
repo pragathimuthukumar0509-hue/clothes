@@ -1,0 +1,461 @@
+
+
+.hit{
+    margin-top: 150px;
+}
+
+/* Main Carousel */
+.tiger {
+    width: 100%;
+    height: 650px;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Carousel Inner */
+.time {
+    width: 100%;
+    height: 650px;
+}
+
+/* First Image */
+.travel {
+    width: 100%;
+    height: 650px;
+    margin: 0;
+    position: relative;
+}
+
+.passion {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Second Image */
+.verify {
+    width: 100%;
+    height: 650px;
+    margin: 0;
+    position: relative;
+}
+
+.couple {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Third Image */
+.miki {
+    width: 100%;
+    height: 650px;
+    margin: 0;
+    position: relative;
+}
+
+.massimo {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Previous Button */
+.thara {
+    width: 7%;
+    height: 650px;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.animal {
+    width: 40px;
+    height: 40px;
+}
+
+.thunder {
+    font-size: 15px;
+}
+
+/* Next Button */
+.fry {
+    width: 7%;
+    height: 650px;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.fish {
+    width: 40px;
+    height: 40px;
+}
+
+.extra {
+    font-size: 15px;
+}
+
+/* Hover Effect */
+.thara:hover,
+.fry:hover {
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+/* Main Div */
+.delivery {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    margin-top: 32px;
+    margin-left: 0px;
+    padding-left: 54px;
+    padding-right: 32px;
+    position: relative;
+}
+
+/* First Box */
+.above {
+    width: 33.33%;
+    height: 55px;
+    margin: 0;
+    border: 1px solid rgb(215, 215, 215);
+    background-color: rgb(248, 248, 248);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-size: 20px;
+    color: rgb(45, 45, 45);
+    font-family: Arial, sans-serif;
+}
+
+/* Second Box */
+.cash {
+    width: 33.33%;
+    height: 55px;
+    margin: 0;
+    border: 1px solid rgb(215, 215, 215);
+    background-color: rgb(248, 248, 248);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-size: 20px;
+    color: rgb(45, 45, 45);
+    font-family: Arial, sans-serif;
+}
+
+/* Third Box */
+.easy {
+    width: 33.33%;
+    height: 55px;
+    margin: 0;
+    border: 1px solid rgb(215, 215, 215);
+    background-color: rgb(248, 248, 248);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-size: 20px;
+    color: rgb(45, 45, 45);
+    font-family: Arial, sans-serif;
+}
+
+/* Icons */
+.above svg,
+.cash svg,
+.easy svg {
+    font-size: 20px;
+    min-width: 20px;
+}
+
+.delivery {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    padding: 0px 54px;
+    margin-top: 32px;
+    position: relative;
+}
+
+.above, .cash, .easy {
+    flex: 1;
+    width: 0;
+    height: 55px;
+    margin: 0;
+    border: 1px solid rgb(215, 215, 215);
+    background-color: rgb(248, 248, 248);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-size: 20px;
+    color: rgb(45, 45, 45);
+    white-space: nowrap;
+}
+
+.above svg, .cash svg, .easy svg {
+    font-size: 20px;
+}
+
+
+
+.size{
+    font-size: 30px;
+    word-spacing: 10px;
+    letter-spacing: 1px;
+    margin-top: 70px;
+}
+
+/* Main Category Layout */
+.category-layout {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 20px;
+    width: 100%;
+    margin-top: 40px;
+    padding: 0;
+}
+
+/* Women Image */
+.out {
+    width: 600px;
+    height: 800px;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.black {
+    width: 600px;
+    height: 800px;
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.woman {
+    width: 600px;
+    height: 800px;
+    object-fit: cover;
+}
+
+/* Women Text */
+.layer {
+    width: 100%;
+    height: 100%;
+}
+
+.third {
+    position: absolute;
+    bottom: 120px;
+    left: 30px;
+    font-size: 50px;
+    color: black;
+}
+
+/* Shoe Carousel */
+.shoe-carousel {
+    width: 900px;
+    height: 400px;
+    flex-shrink: 0;
+}
+
+.letter {
+    width: 100%;
+    height: 400px;
+}
+
+.loter,
+.flower,
+.rest,
+.love {
+    width: 100%;
+    height: 400px;
+}
+
+.rose,
+.nyakaa,
+.sky {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.god{
+    width: 500px;
+    height: 370px;
+    margin-left: 630px;
+    position: relative;
+    bottom: 370px;
+}
+.henna{
+    width: 300px;
+    height: 370px;
+    margin-left: 1170px;
+    position: relative;
+    bottom: 740px;
+}
+.shirts{
+    position: relative;
+    top: 300px;
+    right: 90px;
+}
+
+.image-section {
+    height: 370px;
+    margin-bottom: -250px;
+    padding-bottom: 0;
+}
+
+.frh{
+    font-size: 30px;
+    word-spacing: 10px;
+    letter-spacing: 1px;
+    margin-top: 70px;
+    color: red;
+}
+
+.arri {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    width: 100%;
+    margin: 20px auto 40px;
+    padding: 0 25px;
+    box-sizing: border-box;
+    align-items: start;
+}
+
+.val {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.honey {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 0;
+    background-color: rgb(255, 255, 255);
+    overflow: hidden;
+    box-shadow: none;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.clogs {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    display: block;
+    background-color: rgb(255, 255, 255);
+    transition: transform 0.5s ease;
+}
+
+.square {
+    padding: 12px 5px;
+    text-align: left;
+    background-color: white;
+}
+
+.reat {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: rgb(45, 45, 45);
+    margin: 0 0 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.2px;
+}
+
+.holly {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: rgb(210, 35, 35);
+    margin: 0;
+}
+
+/* HOVER */
+
+.honey:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.honey:hover .clogs {
+    transform: scale(1.06);
+}
+
+
+.shoe-carousel .carousel-caption {
+    background: transparent !important;
+    width: auto;
+    height: auto;
+    left: 15%;
+    right: 15%;
+    bottom: 30px;
+    z-index: 2;
+}
+
+.shoe-carousel .carousel-item img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+
+/* TABLET */
+
+@media (max-width: 992px) {
+    .arri {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .arri {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 0 10px;
+    }
+
+    .clogs {
+        height: 200px;
+    }
+
+    .reat {
+        font-size: 12px;
+    }
+
+    .holly {
+        font-size: 13px;
+    }
+}
+
+.arri {
+    margin-top: 20px;
+    padding-top: 0;
+}
+
+.fresh-title {
+    margin-top: 20px;
+    margin-bottom: 25px;
+    padding: 0;
+}

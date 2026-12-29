@@ -1,0 +1,114 @@
+.shop-layout {
+    display: flex;
+    gap: 35px;
+    padding: 25px 45px;
+    align-items: flex-start;
+}
+
+.har{
+    margin-top: 200px;
+}
+
+/* Filter Sidebar */
+.filter {
+    width: 355px;
+    flex-shrink: 0;
+    font-family: Arial, sans-serif;
+   
+}
+.ais{
+    margin-right: 150px;
+}
+.gory{
+    position: relative;
+    right: 90px;
+    bottom: 10px;
+}
+.filter h2 {
+    font-size: 27px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 17px;
+}
+
+.filter h5 {
+    font-size: 16px;
+    color: #333;
+    margin: 15px 0;
+    font-weight: 500;
+}
+
+.filter hr {
+    border: none;
+    border-top: 1px solid #e8e8e8;
+    margin: 18px 0;
+}
+
+/* Checkbox */
+.check-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    color: #707070;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.check-item input {
+    width: 18px;
+    height: 18px;
+    accent-color: red;
+    cursor: pointer;
+}
+
+/* Show More */
+.show-more {
+    font-size: 16px;
+    color: #333;
+    margin-top: 22px;
+    cursor: pointer;
+    position: relative;
+    right: 150px;
+}
+
+/* Price */
+.theater{
+   position: relative;
+   right: 100px;
+}
+.price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  
+}
+
+.price input {
+    width: 45%;
+    height: 55px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.highest {
+    color: #777;
+    font-size: 14px;
+    margin-top: 18px;
+}
+
+/* Products Area */
+.products {
+    flex: 1;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+.es{
+    position: relative;
+    right: 100px;
+}
+
